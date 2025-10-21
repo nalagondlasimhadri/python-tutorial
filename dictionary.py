@@ -25,3 +25,4 @@ myset = {"mahi","gani","rani","choco",True,1,0,False}
 for x in myset:
   print(x)
   
+print("chocoo " )

@@ -105,3 +105,4 @@
 #  case _:
 #    print("invalid day entered.")  
 
+print(simhadri)
